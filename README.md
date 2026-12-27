@@ -11,16 +11,17 @@ AI Projects & Prototypes:-
 
 1. https://vivekmlresearch.github.io/geo-merchant-ai-agents/ (Geo Merchant AI Agents)
 2. https://vivekmlresearch.github.io/llm-qa-eval-harness/ (Antigravity - LLM Evaluation & Interpretability)
-3. https://vivekmlresearch.github.io/ai-systems-engineering-roadmap/ (GPT 6 Astra - End to End AI Concepts and System Designs)
-4. https://vivekmlresearch.github.io/3d-pathfinding-lab/ (Claude Sonnet - Deterministic Algorithms)
-5. https://vivekmlresearch.github.io/ai-data-lineage-control-plane/ (GPT 6 Astra - AI Program Management)
-6. https://vivekmlresearch.github.io/enterprise-ai-os/ (GPT 6 Astra - A control plane for an AI and software organization)
-7. https://share.gemini.google/FtkMSP61vafr (Google Argon 4 - Trusted (T) - End to End Semiconductor Wafer Inspection PCB)
-8. https://share.gemini.google/vkoOfLi3Vs9B (Google Argon 4 - T - Sounds & Waves)
-9. https://share.gemini.google/nxIYFBNagJOM (Google Argon 4 - T - F1 Quiz with AI Agents)
-10. https://share.gemini.google/vnUUjiLuQci1 (Google Argon - T - Synthetic Data Generation Techniques)
-11. https://share.gemini.google/kHatFTRah5EG (Google Argon - T - Digital Twin's Prototypes)
-12. https://share.gemini.google/d3aQZYx5O4yv (Google Argon - T - Business Boardroom Challenges - Executive Education Simulation)
+3. https://vivekmlresearch.github.io/AI-video-scope/ (Generative Video Observatory)
+4. https://vivekmlresearch.github.io/ai-systems-engineering-roadmap/ (GPT 6 Astra - End to End AI Concepts and System Designs)
+5. https://vivekmlresearch.github.io/3d-pathfinding-lab/ (Claude Sonnet - Deterministic Algorithms)
+6. https://vivekmlresearch.github.io/ai-data-lineage-control-plane/ (GPT 6 Astra - AI Program Management)
+7. https://vivekmlresearch.github.io/enterprise-ai-os/ (GPT 6 Astra - A control plane for an AI and software organization)
+8. https://share.gemini.google/FtkMSP61vafr (Google Argon 4 - Trusted (T) - End to End Semiconductor Wafer Inspection PCB)
+9. https://share.gemini.google/vkoOfLi3Vs9B (Google Argon 4 - T - Sounds & Waves)
+10. https://share.gemini.google/nxIYFBNagJOM (Google Argon 4 - T - F1 Quiz with AI Agents)
+11. https://share.gemini.google/vnUUjiLuQci1 (Google Argon - T - Synthetic Data Generation Techniques)
+12. https://share.gemini.google/kHatFTRah5EG (Google Argon - T - Digital Twin's Prototypes)
+13. https://share.gemini.google/d3aQZYx5O4yv (Google Argon - T - Business Boardroom Challenges - Executive Education Simulation)
 
 
 ## Functional Leadership 
