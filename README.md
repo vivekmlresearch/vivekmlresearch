@@ -21,7 +21,8 @@ AI Projects & Prototypes:-
 10. https://share.gemini.google/nxIYFBNagJOM (Google Argon 4 - T - F1 Quiz with AI Agents)
 11. https://share.gemini.google/vnUUjiLuQci1 (Google Argon - T - Synthetic Data Generation Techniques)
 12. https://share.gemini.google/kHatFTRah5EG (Google Argon - T - Digital Twin's Prototypes)
-13. https://share.gemini.google/d3aQZYx5O4yv (Google Argon - T - Business Boardroom Challenges - Executive Education Simulation)
+13. https://share.gemini.google/d3aQZYx5O4yv (Google Argon - T - Business Boardroom - Executive Education Simulation)
+14. https://github.com/vivekmlresearch/persona-os (Personal AI Assistant - AI Daily Newspaper)
 
 
 ## Functional Leadership 
