@@ -25,7 +25,7 @@ AI Projects & Prototypes:-
 14. https://github.com/vivekmlresearch/persona-os (Personal AI Assistant - AI Daily Newspaper)
 
 
-Demo Videos:
+AI Project Demo Videos:
 
 1. https://vivekmlresearch.github.io/persona-os/showcase/morning-edition.mp4
 
