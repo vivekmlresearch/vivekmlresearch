@@ -25,6 +25,11 @@ AI Projects & Prototypes:-
 14. https://github.com/vivekmlresearch/persona-os (Personal AI Assistant - AI Daily Newspaper)
 
 
+Demo Videos:
+
+1. https://vivekmlresearch.github.io/persona-os/showcase/morning-edition.mp4
+
+
 ## Functional Leadership 
 
 Product Management, Commercial Finance, Market strategy development, Go-to-market planning, Global Data Regulations, Cross Functional Collaborations,  Quality and Sales enablement.
