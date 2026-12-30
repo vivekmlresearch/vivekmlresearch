@@ -27,7 +27,8 @@ AI Projects & Prototypes:-
 
 AI Project Demo Videos:
 
-1. https://vivekmlresearch.github.io/persona-os/showcase/morning-edition.mp4
+1. https://vivekmlresearch.github.io/persona-os/docs/demo/persona-os-video.mp4
+2. https://vivekmlresearch.github.io/persona-os/showcase/morning-edition.mp4
 
 
 ## Functional Leadership 
